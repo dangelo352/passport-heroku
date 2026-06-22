@@ -5,10 +5,10 @@
   "keywords": ["passport", "heroku", "auth", "authn", "authentication", "identity"],
   "repository": {
     "type": "git",
-    "url": "http://github.com/mick/passport-heroku.git"
+    "url": "https://github.com/mick/passport-heroku.git"
   },
   "bugs": {
-    "url": "http://github.com/mick/passport-heroku/issues"
+    "url": "https://github.com/mick/passport-heroku/issues"
   },
   "author": {
     "name": "Mick Thompson",
